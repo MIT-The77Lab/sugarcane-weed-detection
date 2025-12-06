@@ -1,0 +1,139 @@
+# .gitignore for Machine Learning Projects
+
+# --- Datasets ---
+# Avoid committing large data files. Use tools like DVC, Git LFS, or cloud storage.
+*.csv
+*.json
+*.jsonl
+*.xml
+*.xls
+*.xlsx
+*.db
+*.sqlite
+*.sqlite3
+*.npy
+*.npz
+*.hdf5
+*.h5
+*.parquet
+*.arrow
+*.tfrecord
+*.rec
+/data/
+/datasets/
+/raw_data/
+/processed_data/
+
+# --- Model Checkpoints and Artifacts ---
+# Trained models, checkpoints, and other large binary files.
+*.pt
+*.pth
+*.bin
+*.pb
+*.onnx
+*.pkl
+*.pickle
+*.joblib
+*.sav
+/models/
+/checkpoints/
+/saved_models/
+/output/
+/outputs/
+
+# --- Python & Environment ---
+# Virtual environments
+/venv/
+/env/
+/.venv/
+/.env/
+/virtualenv/
+/pyenv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# IPython/Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Pytest cache
+.pytest_cache/
+.coverage
+.coverage.*
+
+# --- IDE and Editor Config ---
+# VS Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+
+# PyCharm
+.idea/
+
+# --- Logs and Reports ---
+# Log files, experiment tracking outputs
+*.log
+/logs/
+/log/
+/reports/
+/tensorboard/
+
+# --- Experiment Tracking Tools ---
+# Weights & Biases
+/wandb/
+wandb/
+
+# MLflow
+/mlruns/
+mlruns/
+
+# DVC (Data Version Control) - ignore cache and temp files
+.dvc/cache
+.dvc/tmp
+.dvc/plots
+
+# --- OS-specific files ---
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# --- Secrets and Credentials ---
+# Never commit secrets. Use environment variables or a secrets manager.
+*.env
+.env.*
+!*.env.example
+secrets.yml
+config.json
+credentials.json
